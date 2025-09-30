@@ -1,14 +1,16 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
     display: flex;
     justify-content: center;
     background-color: rgb(104, 104, 104);
 }
-.quiz-container{
+
+.quiz-container {
     height: fit-content;
     width: 600px;
     margin-top: 150px;
@@ -16,14 +18,17 @@ body{
     box-shadow: 2px 2px 8px black;
     padding: 30px;
 }
-#question{
+
+#question {
     padding-bottom: 30px;
     font-size: 30px;
 }
-.option{
+
+.option {
     padding-bottom: 10px;
 }
-button{
+
+button {
     margin-left: 250px;
     padding: 10px 20px;
     background-color: green;
@@ -32,10 +37,11 @@ button{
     border-radius: 10px;
     cursor: pointer;
 }
-#result{
+
+#result {
     padding: 10px;
     font-size: 20px;
     text-align: center;
     font-weight: bold;
-    
+
 }
